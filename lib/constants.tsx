@@ -32,6 +32,21 @@ export const services = [
 
 export const projects = [
   {
+    title: "Synergy QMP",
+    description: "Bilingual training and certification portal for the Transportation of Dangerous Goods, Class 7. Students study, take a timed exam, and download their certificate, while admins manage everything from a dashboard.",
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL", "Prisma", "Better Auth"],
+    client: "Synergy QMP",
+    problem: "Synergy QMP ran on a 2017 WordPress site paired with a separate PHP application for exams. The plugins no longer received security fixes, course PDFs and the exam answer file could be downloaded by anyone with the link, and student passwords were stored as unsalted MD5 hashes. Years of student records were split across two systems with inconsistent structure.",
+    solution: "Both systems were replaced with a single Next.js application covering the public site, a student area, and a full admin panel, in English and French. Exams save each answer as it is selected and enforce time limits on the server, so a dropped connection never costs a student an attempt. A rehearsed migration moved every student over with their history intact, and existing passwords are upgraded to modern hashing on first sign in.",
+    outcomes: [
+      "1,200+ users migrated with 100% of student history carried over.",
+      "3 security vulnerabilities in the old site resolved.",
+      "2 legacy systems replaced by one maintainable app."
+    ],
+    liveUrl: "https://www.synergyqmp.com",
+    slug: "synergy-qmp"
+  },
+  {
     title: "South West Exposures",
     description: "Medical isotope shield catalogue and inquiry system with a fully customized content management dashboard for managing products efficiently. Engineered for scalability, maintainability, and long-term growth.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL"],
